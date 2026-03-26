@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/rubayat/UT/ECE445L/lab-7-and-10-ibm-uber-cirrus-logic-mcdonalds/sw/test/test_drivers'
+relocations:     []
+...
