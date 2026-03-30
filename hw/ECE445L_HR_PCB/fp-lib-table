@@ -2,3 +2,5 @@
   (version 7)
   (lib (name "ECE445L")(type "KiCad")(uri "${KIPRJMOD}/../Part Libraries/ECE445L.pretty")(options "")(descr ""))
 )
+
+
