@@ -756,307 +756,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:L"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "L"
-				(at -1.27 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "L"
-				(at 1.905 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Inductor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "L_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 0.6323 1.905)
-					(end 0 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 0.6323 0.635)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.6323 -0.635)
-					(end 0 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid 0.6323 -1.905)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "L_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2965,288 +2664,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:TPS63031DSK"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -7.62 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TPS63031DSK"
-				(at 5.08 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm"
-				(at 21.59 -13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps63031.pdf"
-				(at -7.62 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Buck-Boost Converter, 1.8-5.5V Input Voltage, 1A Switch Current, 3.3V Output Voltage, VSON-10 (DSK0010A)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Buck-Boost fixed 3.3V converter"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "WSON*1EP*2.5x2.5mm*P0.5mm*EP1.2x2mm*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TPS63031DSK_0_1"
-				(rectangle
-					(start -7.62 12.7)
-					(end 7.62 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TPS63031DSK_1_1"
-				(pin power_in line
-					(at -10.16 10.16 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 7.62 0)
-					(length 2.54)
-					(name "VINA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "PS/SYNC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "L1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -10.16 0)
-					(length 2.54)
-					(name "L2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -15.24 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -15.24 90)
-					(length 2.54)
-					(hide yes)
-					(name "PGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -15.24 90)
-					(length 2.54)
-					(name "PGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 10.16 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_SPST"
 			(pin_names
 				(offset 0)
@@ -3991,61 +3408,43 @@
 		(uuid "f9e0f00b-ead3-42bd-91f2-9dfb25b91c33")
 	)
 	(junction
-		(at 96.52 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2f7e0595-3d64-481d-8447-a851cf8e76b0")
-	)
-	(junction
-		(at 141.605 128.27)
+		(at 75.565 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30dcb68b-0d83-469c-9fa3-0614d3c7dfb7")
 	)
 	(junction
-		(at 116.205 113.03)
+		(at 50.165 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50315d01-d3fd-4445-a6ca-1a77ec82e138")
 	)
 	(junction
-		(at 46.99 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "524b391d-5a7e-41c2-bb0a-565c9767cd2f")
-	)
-	(junction
-		(at 142.24 128.27)
+		(at 76.2 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c0fec71-e098-4588-80d4-222f0a64f376")
 	)
 	(junction
-		(at 55.88 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68e57b06-57ca-4dde-a144-be710da005a7")
-	)
-	(junction
-		(at 120.015 113.03)
+		(at 53.975 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6b928dc2-1e1a-47cb-9455-e517d40a3cbd")
 	)
 	(junction
-		(at 167.005 113.03)
+		(at 100.965 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82d7215e-ddba-4071-b973-c6315d8df9da")
 	)
 	(junction
-		(at 159.385 113.03)
+		(at 93.345 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83af2df2-9c4d-4eb8-aa5e-423f9dad39fc")
 	)
 	(junction
-		(at 146.685 128.27)
+		(at 80.645 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8449dcaa-2e63-49b8-85a0-da8e2b061584")
@@ -4057,7 +3456,7 @@
 		(uuid "8a83b4a0-d295-438f-aed1-0cf31267f055")
 	)
 	(junction
-		(at 163.195 113.03)
+		(at 97.155 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9113af21-d7f3-49a7-ac91-64d24345fc92")
@@ -4075,13 +3474,13 @@
 		(uuid "bb57c09a-10ea-4ca6-93a0-5ffb0b489b94")
 	)
 	(junction
-		(at 150.495 128.27)
+		(at 84.455 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb8abf3b-a6a6-4ee8-ad6a-5cb7bfd1ecd6")
 	)
 	(junction
-		(at 125.095 113.03)
+		(at 59.055 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dab8a160-8b53-41c5-84f1-0848ff0fd744")
@@ -4142,17 +3541,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 127) (xy 55.88 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "014fe27b-3595-48c2-b55c-2ead674380ef")
-	)
-	(wire
-		(pts
-			(xy 106.045 113.03) (xy 116.205 113.03)
+			(xy 40.005 135.89) (xy 50.165 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4222,16 +3611,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 135.89) (xy 106.68 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18b0487e-1796-4c04-b5b0-afc3e7beee85")
-	)
-	(wire
-		(pts
 			(xy 88.9 46.99) (xy 92.71 46.99)
 		)
 		(stroke
@@ -4252,7 +3631,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.205 113.03) (xy 120.015 113.03)
+			(xy 50.165 135.89) (xy 53.975 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4282,7 +3661,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.115 113.03) (xy 159.385 113.03)
+			(xy 92.075 135.89) (xy 93.345 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4319,16 +3698,6 @@
 			(type default)
 		)
 		(uuid "28ad47c6-3d55-4b43-9f5f-2d1925d58e8a")
-	)
-	(wire
-		(pts
-			(xy 55.88 132.08) (xy 55.88 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "305eeb41-8c2e-42b1-a076-6ee5b2a10d26")
 	)
 	(wire
 		(pts
@@ -4402,53 +3771,13 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 135.89) (xy 62.23 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38d4ca6d-75e1-40bb-9389-ea6c74928d82")
-	)
-	(wire
-		(pts
-			(xy 125.095 125.73) (xy 125.095 128.27)
+			(xy 59.055 148.59) (xy 59.055 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "39021da1-e7d2-4798-b55b-ebd383606d86")
-	)
-	(wire
-		(pts
-			(xy 82.55 135.89) (xy 96.52 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3910d159-080c-4a2b-b440-07077eeebe25")
-	)
-	(wire
-		(pts
-			(xy 46.99 132.08) (xy 35.56 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ce2ed3d-232a-426c-81fe-4a69c815f8bc")
-	)
-	(wire
-		(pts
-			(xy 57.15 156.21) (xy 62.23 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d35fbc7-1a0c-41df-9d9e-28e553c0647b")
 	)
 	(wire
 		(pts
@@ -4462,7 +3791,7 @@
 	)
 	(wire
 		(pts
-			(xy 159.385 125.73) (xy 159.385 128.27)
+			(xy 93.345 148.59) (xy 93.345 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4482,7 +3811,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.095 113.03) (xy 127.635 113.03)
+			(xy 59.055 135.89) (xy 61.595 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4512,7 +3841,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.015 113.03) (xy 125.095 113.03)
+			(xy 53.975 135.89) (xy 59.055 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4572,7 +3901,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 123.19) (xy 142.24 128.27)
+			(xy 76.2 146.05) (xy 76.2 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4582,7 +3911,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.045 107.95) (xy 106.045 113.03)
+			(xy 40.005 130.81) (xy 40.005 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4592,23 +3921,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.095 128.27) (xy 141.605 128.27)
+			(xy 59.055 151.13) (xy 75.565 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5ea0664e-3d62-4d70-add2-1fb543bac7c7")
-	)
-	(wire
-		(pts
-			(xy 57.15 146.05) (xy 57.15 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60ebbcd9-2a01-4ae8-94c4-a6ae9ac5539b")
 	)
 	(wire
 		(pts
@@ -4632,7 +3951,7 @@
 	)
 	(wire
 		(pts
-			(xy 159.385 113.03) (xy 159.385 118.11)
+			(xy 93.345 135.89) (xy 93.345 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4652,7 +3971,7 @@
 	)
 	(wire
 		(pts
-			(xy 150.495 128.27) (xy 159.385 128.27)
+			(xy 84.455 151.13) (xy 93.345 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4682,7 +4001,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.005 113.03) (xy 168.275 113.03)
+			(xy 100.965 135.89) (xy 102.235 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4732,7 +4051,7 @@
 	)
 	(wire
 		(pts
-			(xy 159.385 113.03) (xy 163.195 113.03)
+			(xy 93.345 135.89) (xy 97.155 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4759,16 +4078,6 @@
 			(type default)
 		)
 		(uuid "88bc8041-a1de-443a-830b-064a9a007946")
-	)
-	(wire
-		(pts
-			(xy 55.88 140.97) (xy 62.23 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89d6ec07-4cd2-414c-91b8-0a9e14b48b7a")
 	)
 	(wire
 		(pts
@@ -4822,17 +4131,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 161.29) (xy 72.39 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c6ccd90-3f4d-4d75-aa50-ab1a0f45319e")
-	)
-	(wire
-		(pts
-			(xy 168.275 113.03) (xy 168.275 110.49)
+			(xy 102.235 135.89) (xy 102.235 133.35)
 		)
 		(stroke
 			(width 0)
@@ -4842,7 +4141,7 @@
 	)
 	(wire
 		(pts
-			(xy 141.605 128.27) (xy 141.605 129.54)
+			(xy 75.565 151.13) (xy 75.565 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4862,16 +4161,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 132.08) (xy 46.99 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a114767b-0ff6-41aa-a652-ff249e62582e")
-	)
-	(wire
-		(pts
 			(xy 133.35 34.29) (xy 134.62 34.29)
 		)
 		(stroke
@@ -4879,26 +4168,6 @@
 			(type default)
 		)
 		(uuid "a76c3ce6-4ec3-4a8e-800a-287ed121b102")
-	)
-	(wire
-		(pts
-			(xy 46.99 127) (xy 55.88 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8846a48-61ab-4d7e-8516-224101a0ca45")
-	)
-	(wire
-		(pts
-			(xy 55.88 138.43) (xy 62.23 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a96bbdca-4c44-4866-9989-78b11ae3f324")
 	)
 	(wire
 		(pts
@@ -4922,7 +4191,7 @@
 	)
 	(wire
 		(pts
-			(xy 141.605 128.27) (xy 142.24 128.27)
+			(xy 75.565 151.13) (xy 76.2 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4932,23 +4201,13 @@
 	)
 	(wire
 		(pts
-			(xy 146.685 128.27) (xy 150.495 128.27)
+			(xy 80.645 151.13) (xy 84.455 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c094bd43-1143-40af-a20b-8673e853fd64")
-	)
-	(wire
-		(pts
-			(xy 35.56 132.08) (xy 35.56 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1eab06f-35a8-4cc5-8efc-7d2242724aed")
 	)
 	(wire
 		(pts
@@ -4992,7 +4251,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.095 113.03) (xy 125.095 118.11)
+			(xy 59.055 135.89) (xy 59.055 140.97)
 		)
 		(stroke
 			(width 0)
@@ -5052,16 +4311,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 146.05) (xy 57.15 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5871f80-f169-4245-b55a-cf8a03722aa7")
-	)
-	(wire
-		(pts
 			(xy 60.96 59.69) (xy 65.405 59.69)
 		)
 		(stroke
@@ -5082,7 +4331,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 128.27) (xy 146.685 128.27)
+			(xy 76.2 151.13) (xy 80.645 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5102,16 +4351,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 132.08) (xy 46.99 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebc05d56-5940-4127-b0fe-964a4335efeb")
-	)
-	(wire
-		(pts
 			(xy 60.96 46.99) (xy 65.405 46.99)
 		)
 		(stroke
@@ -5122,7 +4361,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.195 113.03) (xy 167.005 113.03)
+			(xy 97.155 135.89) (xy 100.965 135.89)
 		)
 		(stroke
 			(width 0)
@@ -5210,18 +4449,8 @@
 		)
 		(uuid "0fac0f48-5afc-4efd-9af7-37ee6a99bac2")
 	)
-	(label "BAT_3V3"
-		(at 82.55 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "207088d5-0e94-4d05-808c-2109a106b34b")
-	)
 	(label "BAT_SW"
-		(at 106.045 107.95 0)
+		(at 40.005 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5240,26 +4469,6 @@
 		)
 		(uuid "6f438521-6190-4733-a777-2fefa6eabaae")
 	)
-	(label "BAT_3V3"
-		(at 82.55 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9a434d56-ffb7-41e7-bd15-1e6d53785ddc")
-	)
-	(label "BAT_SW"
-		(at 55.88 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a199fca5-a8c5-4c23-a277-33e5737991f6")
-	)
 	(label "BAT"
 		(at 43.18 115.57 180)
 		(effects
@@ -5269,26 +4478,6 @@
 			(justify right bottom)
 		)
 		(uuid "ad6032dc-9c8a-4362-b870-ce4be0e6a0d6")
-	)
-	(label "BAT_SW"
-		(at 46.99 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb6faa1f-aeab-40a2-97b4-ca90c070c8df")
-	)
-	(label "BAT_SW"
-		(at 55.88 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e10e6fa5-3931-4e7b-ab43-922f81cdb28e")
 	)
 	(global_label "PC5"
 		(shape input)
@@ -6600,7 +5789,7 @@
 	)
 	(symbol
 		(lib_id "ECE445L:C_Polarized")
-		(at 125.095 121.92 0)
+		(at 59.055 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6609,7 +5798,7 @@
 		(fields_autoplaced yes)
 		(uuid "14429751-ee50-4833-8bc1-6dd1c1f53b8d")
 		(property "Reference" "C12"
-			(at 128.27 120.015 0)
+			(at 62.23 142.875 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6618,7 +5807,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 128.27 122.555 0)
+			(at 62.23 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6627,7 +5816,7 @@
 			)
 		)
 		(property "Footprint" "ECE445L:CP_Radial_Tantal200mil"
-			(at 125.095 121.92 0)
+			(at 59.055 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6636,7 +5825,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 125.095 121.92 0)
+			(at 59.055 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6645,7 +5834,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, US symbol"
-			(at 125.095 121.92 0)
+			(at 59.055 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6801,72 +5990,6 @@
 			(project "baseline_project"
 				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
 					(reference "#FLG0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 69.85 161.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "34d0e31c-deb8-4eb6-be56-f1cae23cffab")
-		(property "Reference" "#PWR013"
-			(at 69.85 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "20f14bee-f3e4-494c-8781-e2486b3cd826")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7139,72 +6262,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "58f885ff-5246-45a3-8b39-e7aeb448eb33")
-		(property "Reference" "#PWR019"
-			(at 106.68 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 106.68 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bd868934-2a21-4e9f-b7aa-00a14990ef20")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 265.43 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7271,7 +6328,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 168.275 110.49 0)
+		(at 102.235 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7279,7 +6336,7 @@
 		(dnp no)
 		(uuid "63aea3c2-a5f6-4a06-ad7e-ab5e49083c0b")
 		(property "Reference" "#PWR010"
-			(at 168.275 114.3 0)
+			(at 102.235 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7288,7 +6345,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 170.815 110.49 0)
+			(at 104.775 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7296,7 +6353,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.275 110.49 0)
+			(at 102.235 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7305,7 +6362,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.275 110.49 0)
+			(at 102.235 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7314,7 +6371,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 168.275 110.49 0)
+			(at 102.235 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7336,7 +6393,7 @@
 	)
 	(symbol
 		(lib_id "ECE445L:LP2950-33LPRE3")
-		(at 127.635 113.03 0)
+		(at 61.595 135.89 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7345,7 +6402,7 @@
 		(fields_autoplaced yes)
 		(uuid "66a21d86-8212-4710-a22a-978621b655bc")
 		(property "Reference" "U3"
-			(at 142.875 106.045 0)
+			(at 76.835 128.905 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7353,7 +6410,7 @@
 			)
 		)
 		(property "Value" "LP2950-33LPRE3"
-			(at 142.875 108.585 0)
+			(at 76.835 131.445 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7361,7 +6418,7 @@
 			)
 		)
 		(property "Footprint" "TL431CLPM:VREG_TL431CLPM"
-			(at 154.305 207.95 0)
+			(at 88.265 230.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7371,7 +6428,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/lp2950"
-			(at 154.305 307.95 0)
+			(at 88.265 330.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7381,7 +6438,7 @@
 			)
 		)
 		(property "Description" "Adjustable Micropower Voltage Regulator With Shutdown"
-			(at 127.635 113.03 0)
+			(at 61.595 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7390,7 +6447,7 @@
 			)
 		)
 		(property "Height" "9.34"
-			(at 154.305 507.95 0)
+			(at 88.265 530.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7400,7 +6457,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-LP2950-33LPRE3"
-			(at 154.305 607.95 0)
+			(at 88.265 630.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7410,7 +6467,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LP2950-33LPRE3?qs=iSMark9AYDUagDsOL8Eqdw%3D%3D"
-			(at 154.305 707.95 0)
+			(at 88.265 730.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7420,7 +6477,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 154.305 807.95 0)
+			(at 88.265 830.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7430,7 +6487,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "LP2950-33LPRE3"
-			(at 154.305 907.95 0)
+			(at 88.265 930.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7793,7 +6850,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 141.605 129.54 0)
+		(at 75.565 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7802,7 +6859,7 @@
 		(fields_autoplaced yes)
 		(uuid "7cf832d0-b28b-444f-a95a-c5c3d8144f9a")
 		(property "Reference" "#PWR018"
-			(at 141.605 135.89 0)
+			(at 75.565 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7811,7 +6868,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 141.605 134.62 0)
+			(at 75.565 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7819,7 +6876,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 141.605 129.54 0)
+			(at 75.565 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7828,7 +6885,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 141.605 129.54 0)
+			(at 75.565 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7837,7 +6894,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 141.605 129.54 0)
+			(at 75.565 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7852,73 +6909,6 @@
 			(project "ECE445L_Starter"
 				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
 					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 62.23 143.51 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7ed6bfde-6f46-4f44-884a-4d07fa426ea8")
-		(property "Reference" "#PWR012"
-			(at 55.88 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 143.5099 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 62.23 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3a5e9639-7868-4932-9e44-018eb0316d5d")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -8140,7 +7130,7 @@
 	)
 	(symbol
 		(lib_id "ECE445L:Testpoint")
-		(at 148.59 128.27 0)
+		(at 82.55 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8148,7 +7138,7 @@
 		(dnp no)
 		(uuid "93473976-c2d6-49ba-a029-6da1440cc446")
 		(property "Reference" "TP2"
-			(at 149.86 123.19 0)
+			(at 83.82 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8157,7 +7147,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 144.78 122.555 0)
+			(at 78.74 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8166,7 +7156,7 @@
 			)
 		)
 		(property "Footprint" "ECE445L:Testpoint_1x02_P2.54mm"
-			(at 148.59 122.555 0)
+			(at 82.55 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8175,7 +7165,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 148.59 128.27 0)
+			(at 82.55 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8184,7 +7174,7 @@
 			)
 		)
 		(property "Description" "Testpoint"
-			(at 148.59 128.27 0)
+			(at 82.55 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8209,7 +7199,7 @@
 	)
 	(symbol
 		(lib_id "ECE445L:Testpoint")
-		(at 118.11 113.03 0)
+		(at 52.07 135.89 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8217,7 +7207,7 @@
 		(dnp no)
 		(uuid "97926e9a-850f-4e74-afcb-2728d86f80b8")
 		(property "Reference" "TP1"
-			(at 118.745 107.95 0)
+			(at 52.705 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8226,7 +7216,7 @@
 			)
 		)
 		(property "Value" "+3.7V"
-			(at 111.125 107.95 0)
+			(at 45.085 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8236,7 +7226,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H5.0mm_P2.00mm"
-			(at 118.11 107.315 0)
+			(at 52.07 130.175 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8245,7 +7235,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 118.11 113.03 0)
+			(at 52.07 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8254,7 +7244,7 @@
 			)
 		)
 		(property "Description" "Testpoint"
-			(at 118.11 113.03 0)
+			(at 52.07 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8437,7 +7427,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 48.26 115.57 0)
 			(effects
 				(font
@@ -8474,281 +7464,6 @@
 			(project ""
 				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 46.99 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a96ec8df-e2a3-4ffb-8ea3-5b83528945f1")
-		(property "Reference" "C1"
-			(at 50.8 135.8899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 50.8 138.4299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H5.0mm_P2.00mm"
-			(at 47.9552 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 46.99 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 46.99 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "f953885f-f6c5-4271-856e-78a7c2fcb22c")
-		)
-		(pin "1"
-			(uuid "d8e84a62-2d9a-44fd-a3db-3c6198bb31b6")
-		)
-		(instances
-			(project ""
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 35.56 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ae4b736c-b2fd-4eb6-9786-25a5301cd716")
-		(property "Reference" "C3"
-			(at 39.37 135.8899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 39.37 138.4299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H5.0mm_P2.00mm"
-			(at 36.5252 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 35.56 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 35.56 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4b721440-dbcf-4b79-9762-32edc377aac4")
-		)
-		(pin "1"
-			(uuid "372ee41c-665a-47c4-8bbd-c17f22d0d8b4")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1235a2e-f963-4bcb-ac45-c3cc9babed2f")
-		(property "Reference" "#PWR016"
-			(at 96.52 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fc0a9a29-c311-4bfa-9c05-03bc35bd0164")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 96.52 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8597a1d-ad87-4b94-af9b-e78e374080a4")
-		(property "Reference" "C2"
-			(at 100.33 138.4299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 100.33 140.9699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H5.0mm_P2.00mm"
-			(at 97.4852 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 96.52 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 96.52 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "1f3d53fc-bb6a-45ee-b5a1-5cfeb8d2ebbc")
-		)
-		(pin "1"
-			(uuid "fd51af5a-3709-4fae-b2de-2f294dae1436")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -8824,7 +7539,7 @@
 	)
 	(symbol
 		(lib_id "ECE445L:C_Polarized")
-		(at 159.385 121.92 0)
+		(at 93.345 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8833,7 +7548,7 @@
 		(fields_autoplaced yes)
 		(uuid "bbeb6d92-ddc8-4696-9596-863c08722564")
 		(property "Reference" "C13"
-			(at 163.195 120.015 0)
+			(at 97.155 142.875 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8842,7 +7557,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 163.195 122.555 0)
+			(at 97.155 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8851,7 +7566,7 @@
 			)
 		)
 		(property "Footprint" "ECE445L:CP_Radial_Tantal200mil"
-			(at 159.385 121.92 0)
+			(at 93.345 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8860,7 +7575,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 159.385 121.92 0)
+			(at 93.345 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8869,7 +7584,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, US symbol"
-			(at 159.385 121.92 0)
+			(at 93.345 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8887,72 +7602,6 @@
 			(project "ECE445L_Starter"
 				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 74.93 161.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "beaae4ab-ac6b-4a09-bb36-2ab69631a054")
-		(property "Reference" "#PWR014"
-			(at 74.93 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 74.93 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f24de86f-5f15-433b-a0f7-c841b93784ad")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -9019,307 +7668,6 @@
 			(project ""
 				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 57.15 152.4 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d41cc005-073c-4683-9847-75adbf2785eb")
-		(property "Reference" "L1"
-			(at 58.42 151.1299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2uH"
-			(at 58.42 153.6699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_Radial_D6.0mm_P4.00mm"
-			(at 57.15 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 57.15 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 57.15 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "60d17584-6200-440f-817f-56a153a09d78")
-		)
-		(pin "2"
-			(uuid "0a4ad0f0-7c18-49e7-9fa1-bea78cb65010")
-		)
-		(instances
-			(project ""
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Switching:TPS63031DSK")
-		(at 72.39 146.05 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d443f682-6fd3-462f-b846-e52908dc8bd6")
-		(property "Reference" "U1"
-			(at 72.39 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS63031DSK"
-			(at 72.39 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm"
-			(at 93.98 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps63031.pdf"
-			(at 64.77 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Buck-Boost Converter, 1.8-5.5V Input Voltage, 1A Switch Current, 3.3V Output Voltage, VSON-10 (DSK0010A)"
-			(at 72.39 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "10"
-			(uuid "b4b0810d-677e-41fa-9b34-861a8e180f63")
-		)
-		(pin "1"
-			(uuid "2f8dc119-37bf-4db2-a644-4d6eded76f3b")
-		)
-		(pin "3"
-			(uuid "45c7da97-fc99-4baa-bb2a-d68888135283")
-		)
-		(pin "11"
-			(uuid "2bc816e3-2f95-4d76-8650-48bb040f0c79")
-		)
-		(pin "9"
-			(uuid "fb675613-f912-4afd-8a05-9614d080fea4")
-		)
-		(pin "2"
-			(uuid "2cea83b8-a1aa-4a3f-a4db-1ede615bed35")
-		)
-		(pin "4"
-			(uuid "580a1989-1c8f-4f98-968b-79aba27e5fe1")
-		)
-		(pin "7"
-			(uuid "9f282a97-3b07-494f-934d-567d680830a6")
-		)
-		(pin "6"
-			(uuid "b7ecb8a9-b4d2-40a5-9b84-8cc73613848c")
-		)
-		(pin "8"
-			(uuid "d4c6b3da-9637-4bb1-ae3a-9682d83c8d0f")
-		)
-		(pin "5"
-			(uuid "c0d5c120-1ec6-4d6e-abcf-00e6b9d8580a")
-		)
-		(instances
-			(project ""
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 106.68 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d5fafeb8-3117-433e-94ac-69dd9f0508cc")
-		(property "Reference" "C4"
-			(at 110.49 138.4299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 110.49 140.9699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H5.0mm_P2.00mm"
-			(at 107.6452 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 106.68 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 106.68 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "ac8a2c38-296c-4fff-89a6-d1d6ad805b15")
-		)
-		(pin "1"
-			(uuid "7ea3d120-85a8-478f-a1d5-732d00f7d752")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 35.56 140.97 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dd122699-a6e2-4c3e-adfd-536558594c8d")
-		(property "Reference" "#PWR017"
-			(at 35.56 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 35.56 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 35.56 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "162d6a32-3dc1-4321-8b23-7487ace50744")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9463,7 +7811,7 @@
 	)
 	(symbol
 		(lib_id "ECE445L:Testpoint")
-		(at 165.1 113.03 0)
+		(at 99.06 135.89 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9471,7 +7819,7 @@
 		(dnp no)
 		(uuid "ed12f71b-99b1-4c0e-aa1d-7130e883d2b4")
 		(property "Reference" "TP3"
-			(at 159.385 109.855 0)
+			(at 93.345 132.715 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9480,7 +7828,7 @@
 			)
 		)
 		(property "Value" "BAT_3V3"
-			(at 161.925 107.315 0)
+			(at 95.885 130.175 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9489,7 +7837,7 @@
 			)
 		)
 		(property "Footprint" "ECE445L:Testpoint_1x02_P2.54mm"
-			(at 165.1 107.315 0)
+			(at 99.06 130.175 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9498,7 +7846,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 165.1 113.03 0)
+			(at 99.06 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9507,7 +7855,7 @@
 			)
 		)
 		(property "Description" "Testpoint"
-			(at 165.1 113.03 0)
+			(at 99.06 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9686,72 +8034,6 @@
 			(project "ECE445L_Starter"
 				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
 					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 46.99 140.97 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb329e57-a40d-4d24-9a3d-12e09e49fd5d")
-		(property "Reference" "#PWR015"
-			(at 46.99 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 46.99 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 46.99 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "134a240b-8e65-404d-ab4d-057e24a5d781")
-		)
-		(instances
-			(project "ECE445L_Starter"
-				(path "/69b823fd-c065-40ff-9bb9-c5835555f3eb"
-					(reference "#PWR015")
 					(unit 1)
 				)
 			)
