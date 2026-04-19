@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    CCS Project Spec for Health Monitor (TM4C123GH6PM)
+    Import via: File -> Import -> CCS Projects -> Select this file
+
+    If you get "compiler version not found", right-click the project ->
+    Properties -> General -> select whichever TI ARM compiler is installed.
+-->
+<projectSpec>
+    <project
+        name="HealthMonitor"
+        device="Tiva TM4C123GH6PM"
+        connection="TIVAUSB"
+        toolChain="TI"
+        cgtVersion="20.2.7.LTS"
+        products=""
+        compilerBuildOptions="
+            -mv7M4
+            --float_support=FPv4SPD16
+            -me
+            --define=ccs
+            --define=PART_TM4C123GH6PM
+            --define=TARGET_IS_TM4C123_RB1
+            -I${PROJECT_ROOT}/inc
+            -I${PROJECT_ROOT}/src
+            -g
+            --diag_warning=225
+            --display_error_number
+            --gen_func_subsections=on
+        "
+        linkerBuildOptions="
+            --reread_libs
+            --warn_sections
+            --display_error_number
+            --diag_wrap=off
+            --rom_model
+        "
+        description="Health Monitor: ECG + Heart Rate + IMU Posture on ST7735 LCD"
+        launchWizard="false"
+    >
+
+        <!-- ── Application source ─────────────────────────────────── -->
+        <file path="src/main.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+        <file path="src/ecg_driver.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+        <file path="src/ecg_driver.h"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+        <file path="src/imu_driver.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+        <file path="src/imu_driver.h"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+        <file path="src/i2c_sw.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+        <file path="src/i2c_sw.h"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+        <!-- ── Valvano library ────────────────────────────────────── -->
+        <file path="inc/PLL.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="inc"/>
+
+        <file path="inc/SysTick.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="inc"/>
+
+        <file path="inc/ST7735.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="inc"/>
+
+        <file path="inc/ADCSWTrigger.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="inc"/>
+
+        <file path="inc/tm4c123gh6pm_startup_ccs.c"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="inc"/>
+
+        <!-- ── Linker command file ────────────────────────────────── -->
+        <file path="src/tm4c123gh6pm.cmd"
+              openOnCreation="false" excludeFromBuild="false"
+              action="link" targetDirectory="src"/>
+
+    </project>
+</projectSpec>

@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "ccs-debug",
+      "request": "launch",
+      "name": "Debug HealthMonitor",
+      "projectName": "HealthMonitor",
+      "executable": "${workspaceFolder}/sw/HealthMonitor/Debug/HealthMonitor.out",
+      "device": "Cortex_M.TM4C123GH6PM",
+      "debugProbe": "TIVAUSB",
+      "stopOnEntry": false,
+      "breakOnMain": true,
+      "preLaunchTask": "Build HealthMonitor"
+    }
+  ]
+}
