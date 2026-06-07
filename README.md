@@ -41,4 +41,4 @@ This project combines cardiovascular sensing and motion tracking to give runners
 
 ## Demo
 
-Add photos, a short video, circuit diagram, or screenshots here.
+<img width="3024" height="4032" alt="IMG_0581-preview" src="https://github.com/user-attachments/assets/bc463851-8b6c-4cbc-b9ce-223f9ae11e44" />
